@@ -1,0 +1,27 @@
+:root{
+  --black: #010B13;
+  --white: #FFFDD0;
+  --accent: #00416A;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --black: #FFFDD0;
+    --white: #010B13;
+    --accent: #00BFFF;
+  }
+}
+
+body{
+  font-size: larger;
+  background: var(--white);
+  color: var(--black);
+}
+li{
+  list-style-type: lower-greek;
+}
+li::marker {
+  color: #999999;
+}
+a, a:hover, a:active, a:visited{
+  color: var(--accent) !important;
+}
